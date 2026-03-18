@@ -50,14 +50,13 @@ public class ProductDatabase {
         return true;
     }
 
-    public  List<Product> getProducts() {
+    public void getProducts() {
         for (Product product : products) {
             product.displayInfo();
         }
         if (products.isEmpty()) {
             System.out.println("Chưa có sản phẩm nào.");
         }
-        return products;
     }
 
     public Product findById(String id) {
